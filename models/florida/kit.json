@@ -9,7 +9,7 @@
     "chaise": {
       "file": "chaise.glb",
       "source": "https://www.rcity.co.il/wp-content/uploads/2025/04/FloridaSofaB_CREAM.glb",
-      "triangles": 286224,
+      "triangles": 323232,
       "native": {
         "width": 297.1,
         "height": 89.7,
@@ -30,6 +30,12 @@
           91,
           218.4
         ]
+      },
+      "rears": {
+        "tool": "tools/prepare-florida-rears.cjs",
+        "builtAt": "2026-12-01",
+        "from": "tools/source-models/florida/approved-kit/chaise.glb",
+        "cushions": 3
       }
     },
     "straight": {
