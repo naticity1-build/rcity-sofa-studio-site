@@ -1,6 +1,6 @@
 {
   "model": "gefen",
-  "generatedAt": "2026-11-15",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,7 +45,7 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "grey",
       "seats": 2,
-      "triangles": 201824,
+      "triangles": 207676,
       "native": {
         "width": 319.2,
         "height": 88.1,
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           109.2,
+          179.2,
           199.3
-        ]
+        ],
+        "armReturnEnd": 20.1
       }
     },
     "straight": {

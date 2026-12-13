@@ -1,6 +1,6 @@
 {
   "model": "vienna",
-  "generatedAt": "2026-11-15",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,14 +45,14 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 1,
-      "triangles": 214226,
+      "triangles": 220986,
       "native": {
         "width": 299.6,
         "height": 99.5,
-        "length": 199.7,
+        "length": 199.6,
         "chaiseSide": "left",
         "depth": 101.7,
-        "chaiseLength": 199.7,
+        "chaiseLength": 199.6,
         "chaiseColumn": 150.6,
         "armOtherSide": 25.3,
         "xBreaks": [
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           101.7,
-          199.7
-        ]
+          174.4,
+          199.6
+        ],
+        "armReturnEnd": 25.3
       }
     },
     "straight": {

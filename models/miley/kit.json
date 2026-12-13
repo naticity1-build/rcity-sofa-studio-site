@@ -1,6 +1,6 @@
 {
   "model": "miley",
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,7 +45,7 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 1,
-      "triangles": 173036,
+      "triangles": 177284,
       "native": {
         "width": 320,
         "height": 100.2,
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           120,
+          159,
           200
-        ]
+        ],
+        "armReturnEnd": 41
       }
     },
     "straight": {

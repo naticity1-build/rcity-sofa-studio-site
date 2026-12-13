@@ -1,6 +1,6 @@
 {
   "model": "bamboo",
-  "generatedAt": "2026-11-15",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,27 +45,29 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 2,
-      "triangles": 112778,
+      "triangles": 114826,
       "native": {
-        "width": 299.5,
+        "width": 299.8,
         "height": 97.1,
-        "length": 200.9,
+        "length": 199.8,
         "chaiseSide": "left",
         "depth": 105.9,
-        "chaiseLength": 200.9,
-        "chaiseColumn": 100.3,
+        "chaiseLength": 199.8,
+        "chaiseColumn": 100.6,
         "armOtherSide": 15.2,
         "xBreaks": [
           0,
-          100.3,
-          284.3,
-          299.5
+          100.6,
+          284.5,
+          299.8
         ],
         "zBreaks": [
           0,
           105.9,
-          200.9
-        ]
+          184.5,
+          199.8
+        ],
+        "armReturnEnd": 15.2
       }
     },
     "straight": {

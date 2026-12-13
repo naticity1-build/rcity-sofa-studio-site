@@ -1,6 +1,6 @@
 {
   "model": "renal",
-  "generatedAt": "2026-11-17",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,7 +45,7 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "taupe",
       "seats": 2,
-      "triangles": 77128,
+      "triangles": 82804,
       "native": {
         "width": 320,
         "height": 94.3,
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           104,
+          141.8,
           180
-        ]
+        ],
+        "armReturnEnd": 38.2
       }
     },
     "straight": {

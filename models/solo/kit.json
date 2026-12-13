@@ -1,6 +1,6 @@
 {
   "model": "solo",
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,7 +45,7 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 1,
-      "triangles": 170144,
+      "triangles": 173976,
       "native": {
         "width": 300,
         "height": 97.3,
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           120,
+          160,
           200
-        ]
+        ],
+        "armReturnEnd": 40
       }
     },
     "straight": {

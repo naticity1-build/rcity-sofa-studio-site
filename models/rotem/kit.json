@@ -1,6 +1,6 @@
 {
   "model": "rotem",
-  "generatedAt": "2026-11-17",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,7 +45,7 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 2,
-      "triangles": 246498,
+      "triangles": 251606,
       "native": {
         "width": 300,
         "height": 91.6,
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           90,
+          190,
           200
-        ]
+        ],
+        "armReturnEnd": 10
       }
     },
     "straight": {

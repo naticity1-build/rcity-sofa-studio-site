@@ -1,6 +1,6 @@
 {
   "model": "leo",
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,7 +45,7 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "taupe",
       "seats": 2,
-      "triangles": 147166,
+      "triangles": 154918,
       "native": {
         "width": 300,
         "height": 92.6,
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           100,
+          173.4,
           200
-        ]
+        ],
+        "armReturnEnd": 26.6
       }
     },
     "straight": {

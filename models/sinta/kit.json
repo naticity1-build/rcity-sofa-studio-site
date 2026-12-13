@@ -1,6 +1,6 @@
 {
   "model": "sinta",
-  "generatedAt": "2026-11-17",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -73,7 +73,7 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "taupe",
       "seats": 1,
-      "triangles": 101460,
+      "triangles": 107004,
       "native": {
         "width": 299.8,
         "height": 90.6,
@@ -92,14 +92,16 @@
         "zBreaks": [
           0,
           110,
+          213.2,
           250
-        ]
+        ],
+        "armReturnEnd": 36.8
       },
       "bySeats": {
         "3": {
           "file": "corner-3seats.glb",
           "source": "tools/source-models/sinta/rcity-124457-studio-corner-3seats.glb",
-          "triangles": 106460,
+          "triangles": 112004,
           "native": {
             "width": 299.8,
             "height": 90.6,
@@ -118,8 +120,10 @@
             "zBreaks": [
               0,
               110,
+              213.2,
               250
-            ]
+            ],
+            "armReturnEnd": 36.8
           }
         }
       }

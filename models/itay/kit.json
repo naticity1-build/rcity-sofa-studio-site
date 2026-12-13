@@ -1,6 +1,6 @@
 {
   "model": "itay",
-  "generatedAt": "2026-11-15",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,14 +45,14 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "grey",
       "seats": 1,
-      "triangles": 197834,
+      "triangles": 200722,
       "native": {
         "width": 299.8,
         "height": 81.4,
-        "length": 200.5,
+        "length": 199.8,
         "chaiseSide": "left",
         "depth": 110.3,
-        "chaiseLength": 200.5,
+        "chaiseLength": 199.8,
         "chaiseColumn": 150.6,
         "armOtherSide": 42.3,
         "xBreaks": [
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           110.3,
-          200.5
-        ]
+          157.5,
+          199.8
+        ],
+        "armReturnEnd": 42.3
       }
     },
     "straight": {

@@ -1,6 +1,6 @@
 {
   "model": "omer",
-  "generatedAt": "2026-11-17",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,14 +45,14 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 1,
-      "triangles": 113772,
+      "triangles": 120460,
       "native": {
         "width": 299.4,
         "height": 96.3,
-        "length": 200,
+        "length": 199.4,
         "chaiseSide": "left",
         "depth": 100,
-        "chaiseLength": 200,
+        "chaiseLength": 199.4,
         "chaiseColumn": 149.7,
         "armOtherSide": 33.4,
         "xBreaks": [
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           100,
-          200
-        ]
+          166,
+          199.4
+        ],
+        "armReturnEnd": 33.4
       }
     },
     "straight": {

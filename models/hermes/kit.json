@@ -1,6 +1,6 @@
 {
   "model": "hermes",
-  "generatedAt": "2026-11-15",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -53,19 +53,21 @@
         "chaiseSide": "left",
         "depth": 100.2,
         "chaiseLength": 230.4,
-        "chaiseColumn": 105,
+        "chaiseColumn": 104.2,
         "armOtherSide": 46,
         "xBreaks": [
           0,
-          105,
+          104.2,
           284.4,
           330.4
         ],
         "zBreaks": [
           0,
           100.2,
+          184.4,
           230.4
-        ]
+        ],
+        "armReturnEnd": 46
       }
     },
     "straight": {

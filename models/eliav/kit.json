@@ -1,6 +1,6 @@
 {
   "model": "eliav",
-  "generatedAt": "2026-11-15",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,7 +45,7 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "taupe",
       "seats": 1,
-      "triangles": 160796,
+      "triangles": 163272,
       "native": {
         "width": 300,
         "height": 86.4,
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           95.5,
+          181.8,
           200
-        ]
+        ],
+        "armReturnEnd": 18.2
       }
     },
     "straight": {

@@ -1,6 +1,6 @@
 {
   "model": "tavor",
-  "generatedAt": "2026-11-17",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,14 +45,14 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "sage",
       "seats": 1,
-      "triangles": 174728,
+      "triangles": 183848,
       "native": {
         "width": 300,
         "height": 88.3,
-        "length": 200.3,
+        "length": 200,
         "chaiseSide": "left",
         "depth": 110,
-        "chaiseLength": 200.3,
+        "chaiseLength": 200,
         "chaiseColumn": 149.7,
         "armOtherSide": 27,
         "xBreaks": [
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           110,
-          200.3
-        ]
+          173,
+          200
+        ],
+        "armReturnEnd": 27
       }
     },
     "straight": {

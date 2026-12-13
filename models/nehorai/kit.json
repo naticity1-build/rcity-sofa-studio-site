@@ -1,6 +1,6 @@
 {
   "model": "nehorai",
-  "generatedAt": "2026-11-16",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,14 +45,14 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 2,
-      "triangles": 237806,
+      "triangles": 248010,
       "native": {
         "width": 329.9,
         "height": 94.5,
-        "length": 250,
+        "length": 249.9,
         "chaiseSide": "left",
         "depth": 100,
-        "chaiseLength": 250,
+        "chaiseLength": 249.9,
         "chaiseColumn": 100.2,
         "armOtherSide": 11.4,
         "xBreaks": [
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           100,
-          250
-        ]
+          238.5,
+          249.9
+        ],
+        "armReturnEnd": 11.4
       }
     },
     "straight": {

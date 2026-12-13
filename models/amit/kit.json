@@ -1,6 +1,6 @@
 {
   "model": "amit",
-  "generatedAt": "2026-11-17",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,7 +45,7 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 2,
-      "triangles": 200200,
+      "triangles": 209512,
       "native": {
         "width": 320,
         "height": 99.3,
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           130,
+          164,
           200
-        ]
+        ],
+        "armReturnEnd": 36
       }
     },
     "straight": {

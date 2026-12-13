@@ -1,6 +1,6 @@
 {
   "model": "elita",
-  "generatedAt": "2026-11-15",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,14 +45,14 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 1,
-      "triangles": 169182,
+      "triangles": 172612,
       "native": {
         "width": 299.8,
         "height": 95.9,
-        "length": 200.1,
+        "length": 199.8,
         "chaiseSide": "left",
         "depth": 110.1,
-        "chaiseLength": 200.1,
+        "chaiseLength": 199.8,
         "chaiseColumn": 150.1,
         "armOtherSide": 30,
         "xBreaks": [
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           110.1,
-          200.1
-        ]
+          169.9,
+          199.8
+        ],
+        "armReturnEnd": 29.9
       }
     },
     "straight": {

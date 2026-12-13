@@ -66,8 +66,8 @@
       "source": "https://www.rcity.co.il/wp-content/uploads/2025/04/FloridaSofaB_CREAM.glb",
       "builtFrom": "chaise.glb",
       "tool": "tools/prepare-florida-corner.cjs",
-      "builtAt": "2026-12-01",
-      "triangles": 372576,
+      "builtAt": "2026-12-09",
+      "triangles": 459680,
       "native": {
         "width": 297.1,
         "height": 89.7,
@@ -86,8 +86,10 @@
         "zBreaks": [
           0,
           91,
+          198.7,
           218.4
-        ]
+        ],
+        "armReturnEnd": 19.7
       }
     }
   }

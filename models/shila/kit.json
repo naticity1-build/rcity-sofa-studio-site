@@ -1,6 +1,6 @@
 {
   "model": "shila",
-  "generatedAt": "2026-11-17",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,7 +45,7 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 1,
-      "triangles": 160172,
+      "triangles": 164672,
       "native": {
         "width": 300,
         "height": 95.1,
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           120,
+          154.7,
           200
-        ]
+        ],
+        "armReturnEnd": 45.3
       }
     },
     "straight": {

@@ -1,6 +1,6 @@
 {
   "model": "romi",
-  "generatedAt": "2026-11-17",
+  "generatedAt": "2026-12-09",
   "tool": "tools/prepare-model-kit.cjs",
   "units": "cm",
   "frame": "x: viewer-left → right, y: floor → up, z: back → front",
@@ -45,14 +45,14 @@
       "sourceChaiseSide": "right",
       "naturalSwatch": "cream",
       "seats": 2,
-      "triangles": 192424,
+      "triangles": 197080,
       "native": {
         "width": 299.7,
         "height": 92.4,
-        "length": 200.4,
+        "length": 200.2,
         "chaiseSide": "left",
         "depth": 100,
-        "chaiseLength": 200.4,
+        "chaiseLength": 200.2,
         "chaiseColumn": 100.1,
         "armOtherSide": 30.6,
         "xBreaks": [
@@ -64,8 +64,10 @@
         "zBreaks": [
           0,
           100,
-          200.4
-        ]
+          169.6,
+          200.2
+        ],
+        "armReturnEnd": 30.6
       }
     },
     "straight": {
